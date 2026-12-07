@@ -1,0 +1,14 @@
+# Entorno y caché
+.venv/
+__pycache__/
+*.pyc
+.claude/
+
+# Copias y respaldos locales
+visual.zip
+visual/
+*.zip.part
+
+# Datos pesados o reemplazados (se obtienen en dtpm.cl)
+datos_raw/gtfs_historicos_2026/
+datos_limpios/obsoletos/

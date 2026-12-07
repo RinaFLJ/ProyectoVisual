@@ -1,0 +1,18 @@
+<section id="datos" class="foot">
+<p class="eyebrow">Datos y limpieza</p>
+<h2>Tres fuentes oficiales de la misma semana de abril</h2>
+<div class="row">
+<div class="card"><h3>Demanda real</h3><p>Subidas validadas con Bip! y GPS, por paradero y media hora</p></div>
+<div class="card"><h3>Oferta programada</h3><p>GTFS V161 del DTPM: 416 recorridos y sus frecuencias</p></div>
+<div class="card"><h3>Territorio</h3><p>282 zonas pagas y 39 comunas agrupadas en 5 zonas</p></div>
+</div>
+<div class="flow">
+<div class="step"><div class="n">761.557</div><p>filas crudas de subidas</p></div>
+<div class="step"><div class="n">−14.022</div><p>Metro y Tren (fuera de alcance)</p></div>
+<div class="step"><div class="n">−101</div><p>nulos y centinelas de GPS</p></div>
+<div class="step"><div class="n">747.434</div><p>filas válidas · 0 duplicados</p></div>
+<div class="step final"><div class="n">1.567.245 × 10</div><p>dataset final, sin nulos</p></div>
+</div>
+<p class="footer">Detalle en la bitácora de limpieza · Fuente: dtpm.cl</p>
+<aside>Usamos datos abiertos del DTPM. Lo importante es que demanda y oferta son de la misma semana, así que la comparación es justa. Limpiamos Metro y Tren, los nulos del GPS y estandarizamos formatos; no hubo duplicados. Excluimos tramos sin buses programados y cargas imposibles, que son solo el 0,13 % de las subidas. Quedó un dataset de 1,5 millones de filas. (≈1 min)</aside>
+</section>

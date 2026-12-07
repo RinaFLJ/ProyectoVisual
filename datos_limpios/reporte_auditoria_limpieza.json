@@ -1,0 +1,98 @@
+{
+  "fuentes": {
+    "demanda": "Subidas_Paradero_Estacion_2026_04.xlsx (DTPM, promedio laboral 13-17 abr 2026, sáb 11 y dom 12 abr)",
+    "oferta": "GTFS_20260321_v3.zip (DTPM, programa V161 vigente del 21 mar al 17 abr 2026)",
+    "zonas_pagas": "Base_Dato_ZP_31-07-2025_L436.xlsx (DTPM)",
+    "limites_comunales": "rm_comunas.geojson"
+  },
+  "gtfs": {
+    "paraderos_en_stops_txt": 18364,
+    "paraderos_sin_coordenadas": 5565,
+    "paraderos_fuera_de_la_rm": 0,
+    "paraderos_validos": 12799,
+    "recorridos_bus": 416,
+    "viajes_bus_laboral_sabado_domingo": 14436,
+    "frecuencias_post_medianoche_normalizadas": 1675
+  },
+  "subidas": {
+    "filas_crudas_totales": 761557,
+    "excluidas_metro_y_tren": 14022,
+    "excluidas_nulos_o_centinela_SIN_SIMIT_SIN_COMUNA": 101,
+    "excluidas_tipo_dia_invalido": 0,
+    "excluidas_paraderos_obsoletos_no_en_gtfs": 0,
+    "paraderos_obsoletos_unicos": 0,
+    "excluidas_valor_no_numerico": 0,
+    "excluidas_subidas_cero_o_negativas": 0,
+    "excluidas_duplicadas": 0,
+    "filas_validas_paradero_mediahora": 747434,
+    "paraderos_con_demanda": 11953,
+    "comunas": 39,
+    "subidas_validas_total": 4597143.0
+  },
+  "integracion": {
+    "tramos_con_demanda_sin_oferta_programada_excluidos": 1195,
+    "subidas_en_tramos_sin_oferta_excluidas": 2352.6,
+    "paraderos_catalogo": 11953,
+    "paraderos_por_zona": {
+      "Sur": 3885,
+      "Oriente": 2403,
+      "Centro": 2219,
+      "Poniente": 2165,
+      "Norte": 1281
+    },
+    "paraderos_nodo_mayor_intermodal": 120,
+    "umbral_p99_nodo_mayor_subidas_dia_laboral": 2287.0,
+    "paraderos_zona_paga": 282,
+    "filas_dataset_paradero_mediahora": 1567245,
+    "columnas_dataset_paradero_mediahora": 10,
+    "nulos_dataset_paradero_mediahora": 0,
+    "variables_calculadas": [
+      "buses (pasadas de bus programadas por paradero en la media hora, desde GTFS)",
+      "n_recorridos_activos",
+      "intervalo_espera_min = 30 / buses",
+      "frec_media_ruta_min = 30 / (buses / n_recorridos_activos)",
+      "pasajeros_por_bus = subidas / max(buses, 1)",
+      "estado_code (Sobreoferta / Equilibrado / Alta Presión / Déficit Crítico)",
+      "zona (5 zonas de Santiago a partir de la comuna)",
+      "tipo_paradero (Nodo Mayor / Intermodal vs. Regular)",
+      "es_zona_paga + horarios"
+    ]
+  },
+  "clasificacion": {
+    "metodo": "Carga = subidas / max(buses programados, 1) por paradero y media hora; umbrales = percentiles de la carga en tramos con subidas > 0 (semana tipo).",
+    "piso_buses_tramo": 1.0,
+    "capacidad_max_pax_bus": 90.0,
+    "umbral_equilibrado_p25": 0.196,
+    "umbral_alta_presion_p80": 1.072,
+    "umbral_deficit_critico_p95": 2.685,
+    "min_subidas_alta_presion": 4.0,
+    "min_subidas_deficit_critico": 9.0,
+    "filas_excluidas_carga_imposible": 8,
+    "subidas_excluidas_carga_imposible": 3516.8,
+    "distribucion_estado_por_dia": {
+      "Laboral": {
+        "Déficit Crítico": 0.0291,
+        "Alta Presión": 0.0787,
+        "Equilibrado": 0.3284,
+        "Sobreoferta": 0.5638
+      },
+      "Sábado": {
+        "Déficit Crítico": 0.0187,
+        "Alta Presión": 0.0656,
+        "Equilibrado": 0.2707,
+        "Sobreoferta": 0.6449
+      },
+      "Domingo": {
+        "Déficit Crítico": 0.0098,
+        "Alta Presión": 0.0402,
+        "Equilibrado": 0.2282,
+        "Sobreoferta": 0.7217
+      }
+    },
+    "umbrales_zona_pasadas": {
+      "equilibrado": 0.121,
+      "alta_presion": 0.673,
+      "sobrecarga": 1.028
+    }
+  }
+}
