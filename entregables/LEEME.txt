@@ -1,9 +1,11 @@
-Entregables del proyecto (respaldo 6-dic-2026)
+Entregables del proyecto
 
 - Informe_Red_Santiago.docx: informe (exportado de claude.ai). Falta pegar capturas en la sección 5.
 - Bitacora_limpieza_Red_Santiago.docx: bitácora de limpieza (1 página).
-- presentacion_fuente/: archivos fuente de la presentación (HTML/CSS, 11 láminas).
-  La presentación en .pptx o PDF se descarga desde claude.ai (Compartir > Exportar):
+- Presentacion_Red_Santiago.pdf: presentación en PDF (11 láminas, 16:9), respaldo.
+  Faltan el nombre en la portada y la captura del dashboard en la lámina 5.
+- presentacion_fuente/: archivos fuente de la presentación (HTML/CSS).
+  La versión editable (.pptx) se descarga desde claude.ai (Compartir > Exportar):
   https://claude.ai/artifact/BJCS57j8NYByLHAAMSXzwp
 
 Versiones en línea (editables):

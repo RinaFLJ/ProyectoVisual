@@ -8,7 +8,7 @@ Proceso completo de datos del dashboard, de punta a punta y en orden:
   2. generar_zonas_santiago.py  -> polígonos de las 5 zonas (santiago_zonas.geojson)
   3. generar_flota_en_calle.py  -> buses en circulación simultánea (red_flota_en_calle.json)
 
-Uso:  .venv/bin/python regenerar_datos.py
+Uso (desde la raíz):  .venv/bin/python procesamiento/regenerar_datos.py
 """
 
 import time

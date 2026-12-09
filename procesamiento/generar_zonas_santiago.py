@@ -19,7 +19,7 @@ from shapely.ops import unary_union
 
 from limpiar_datos_red import COMUNA_TO_ZONA, ZONA_ORDER
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # raíz del proyecto
 RM_GEOJSON = os.path.join(BASE_DIR, "datos_raw", "rm_comunas.geojson")
 STOPS_PARQUET = os.path.join(BASE_DIR, "datos_limpios", "red_paraderos_catalogo.parquet")
 OUT_ZONAS_GEOJSON = os.path.join(BASE_DIR, "datos_limpios", "santiago_zonas.geojson")

@@ -27,7 +27,7 @@ import zipfile
 import xml.etree.ElementTree as ET
 from collections import defaultdict
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # raíz del proyecto
 RAW_DIR = os.path.join(BASE_DIR, "datos_raw")
 OUT_DIR = os.path.join(BASE_DIR, "datos_limpios")
 

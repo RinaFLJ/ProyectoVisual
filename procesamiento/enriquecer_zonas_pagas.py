@@ -17,7 +17,7 @@ from collections import defaultdict
 import numpy as np
 import pandas as pd
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # raíz del proyecto
 ZP_XLSX = os.path.join(BASE_DIR, "datos_raw", "Base_Dato_ZP_31-07-2025_L436.xlsx")
 STOPS_PARQUET = os.path.join(BASE_DIR, "datos_limpios", "red_paraderos_catalogo.parquet")
 

@@ -8,8 +8,8 @@ Generador de datasets cada 30 minutos (Paradero x Tipo_dia x Slot 0..47) — Sis
   5. reporte_auditoria_limpieza.json       (conteos de cada paso de limpieza + umbrales de clasificación)
 
 La limpieza de las fuentes vive en limpiar_datos_red.py. Uso:
-  python generar_datos_horarios.py               # proceso completo
-  python generar_datos_horarios.py --solo-estados # solo recalcula carga y estado
+  python procesamiento/generar_datos_horarios.py               # proceso completo
+  python procesamiento/generar_datos_horarios.py --solo-estados # solo recalcula carga y estado
 """
 
 from __future__ import annotations
