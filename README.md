@@ -31,13 +31,11 @@ visual/
 │   ├── generar_flota_en_calle.py   Buses en circulación simultánea
 │   ├── enriquecer_zonas_pagas.py   Zonas pagas oficiales
 │   └── Limpieza_Sistema_Red_DTPM.ipynb   Notebook de la limpieza
-├── entregables/
-│   ├── Informe_Red_Santiago.docx
-│   ├── Bitacora_limpieza_Red_Santiago.docx
-│   ├── Presentacion_Red_Santiago.pdf
-│   └── presentacion_fuente/        Fuentes HTML/CSS de las 11 láminas
-└── docs/
-    └── Pauta_Proyecto.pdf          Pauta del curso
+└── entregables/
+    ├── Informe_Red_Santiago.docx
+    ├── Bitacora_limpieza_Red_Santiago.docx
+    ├── Presentacion_Red_Santiago.pdf
+    └── presentacion_fuente/        Fuentes HTML/CSS de las 11 láminas
 ```
 
 ## Fuentes
